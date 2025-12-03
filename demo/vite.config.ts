@@ -8,6 +8,7 @@ export default defineConfig({
   base,
   plugins: [react(), tailwindcss()],
   server: {
+    allowedHosts: true,
     port: 5173,
   },
   optimizeDeps: {

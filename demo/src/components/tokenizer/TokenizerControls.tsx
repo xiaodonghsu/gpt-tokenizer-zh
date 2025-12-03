@@ -84,7 +84,7 @@ export function TokenizerControls({
             )}
             aria-hidden="true"
           />
-          Show all tokens
+          显示所有的token
         </button>
       </div>
       {loadError && (

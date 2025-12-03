@@ -42,7 +42,8 @@ export function ChatMessageCard({
           </Select>
         </div>
         <div className="flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
-          <span>Tokens: {formatNumber(tokenCount, 0)}</span>
+          <span>字符数: {formatNumber((message.content ?? '').length, 0)}</span>
+          <span>Token数: {formatNumber(tokenCount, 0)}</span>
           <button
             type="button"
             onClick={() => onRemove(message.id)}

@@ -63,57 +63,47 @@ export function TokenizationPrimer({
   return (
     <Card>
       <CardHeader className="gap-3">
-        <CardTitle>What is tokenization?</CardTitle>
+        <CardTitle>什么是分词？</CardTitle>
         <CardDescription>
-          Large language models do not see words directly — they read tokens.
-          Try a short experiment with the active model to see how the pieces
-          line up.
+          大型语言模型并不直接识别单词——它们读取的是标记。
+          尝试用当前活跃模型进行简短实验，看看这些片段是如何对应排列的。
         </CardDescription>
       </CardHeader>
       <CardContent className="gap-6">
         <div className="space-y-3 text-md leading-relaxed text-slate-600 dark:text-slate-200">
           <p>
-            Tokenization breaks text into tiny chunks called{' '}
-            <strong>tokens</strong>. A token might be a whole word, part of a
-            word, or even punctuation. The exact split depends on the tokenizer
-            your model uses.
+            分词将文本拆分成称为{' '}
+            <strong>标记</strong> 的小片段。一个标记可能是一个完整的单词、单词的一部分，甚至是一个标点符号。具体的拆分方式取决于你的模型所使用的分词器。
           </p>
           <p>
-            Language models process tokens in sequence. They guess the next
-            token, one piece at a time, using everything they have already seen.
+            语言模型按顺序处理标记。它们根据已读取的内容，逐段预测下一个标记。
             {contextWindowDisplay ? (
               <span>
                 {' '}
-                {modelName} can keep about{' '}
-                <strong>{contextWindowDisplay}</strong> in its short-term memory
-                before it needs to drop or summarize earlier tokens.
+                {modelName} 模型在短期记忆中能保留约 {' '}
+                <strong>{contextWindowDisplay}</strong> 个标记，超过此数量后就需要丢弃或总结之前的标记。
               </span>
             ) : null}
           </p>
           <ul className="space-y-2 rounded-2xl border border-slate-200/70 bg-white/95 p-4 text-slate-600 shadow-sm dark:border-slate-800/60 dark:bg-slate-900/70 dark:text-slate-200">
             <li>
-              <strong>1. Start with text.</strong> Write anything: a question,
-              code, or instructions.
+              <strong>1. 从文本开始。</strong> 输入任意内容：问题、代码或指令皆可。
             </li>
             <li>
-              <strong>2. Split it into tokens.</strong> Each token gets an ID.
-              You can show those IDs with the toggle above the playground.
+              <strong>2. 将其拆分为标记。</strong> 个标记会获得一个ID，您可以通过演示区域上方的开关显示这些ID。
             </li>
             <li>
-              <strong>3. Count the tokens.</strong> Pricing and context limits
-              are measured in tokens, so shorter tokens mean cheaper, faster
-              prompts.
+              <strong>3. 统计标记数量。</strong> 计费和上下文限制均以标记数为基准，因此标记越少意味着提示成本更低、响应更快。
             </li>
           </ul>
         </div>
 
         <div className="rounded-2xl border border-slate-200/70 bg-white/95 p-4 shadow-sm dark:border-slate-800/60 dark:bg-slate-900/70">
           <p className="text-xs font-medium uppercase tracking-wide text-slate-500 dark:text-slate-400">
-            Try it with {modelName}
+            试一试： {modelName}
           </p>
           <p className="mt-1 text-md text-slate-600 dark:text-slate-200">
-            Edit the text below to see how the tokenizer slices it. The
-            highlighted chips match the tokens the model receives.
+            编辑下方文本，观察分词器如何对其进行切分。高亮显示的片段对应模型接收到的标记。
           </p>
           <div className="mt-4">
             <TokenInput

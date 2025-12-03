@@ -12,10 +12,10 @@ export function TokenVisualizer({ segments, showTokenIds, error }: TokenVisualiz
     <div className="rounded-2xl border border-slate-200/70 bg-white/95 p-5 shadow-sm dark:border-slate-800/60 dark:bg-slate-900/70">
       <div className="mb-3 flex items-center justify-between">
         <h3 className="text-sm font-semibold text-slate-800 dark:text-slate-100">
-          Tokenized conversation preview
+          标记后对话预览
         </h3>
         <span className="text-xs text-slate-500 dark:text-slate-400">
-          Hover to reveal {showTokenIds ? 'decoded text' : 'token IDs'}
+          悬停显示 {showTokenIds ? 'decoded text' : '标记ID'}
         </span>
       </div>
       <div className="flex flex-wrap gap-x-1.5 gap-y-2 whitespace-pre-wrap">

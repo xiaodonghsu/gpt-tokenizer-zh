@@ -117,7 +117,7 @@ export default function App() {
                   : 'flex-1 rounded-full px-4 py-2 transition-colors hover:bg-slate-100 dark:hover:bg-slate-800/80'
               }
             >
-              Single prompt
+              单独提示词
             </button>
             <button
               type="button"
@@ -130,7 +130,7 @@ export default function App() {
                   : 'flex-1 rounded-full px-4 py-2 transition-colors hover:bg-slate-100 dark:hover:bg-slate-800/80'
               }
             >
-              Chat conversation tokens
+              对话提示词
             </button>
           </nav>
 
